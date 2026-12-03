@@ -1,0 +1,58 @@
+{
+  "name": "dsh-bothpage",
+  "version": "0.1.1",
+  "description": "Get you and your agents on the same page: concise Markdown + Git notes, offline semantic recall, and two-way Markdown ⇄ Mind Map.",
+  "type": "module",
+  "homepage": "https://zhiyuanv.com/bothpage.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhiyuanvision-lang/BothPage.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "bothpage",
+    "notes",
+    "markdown",
+    "mindmap",
+    "mcp"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "dist",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

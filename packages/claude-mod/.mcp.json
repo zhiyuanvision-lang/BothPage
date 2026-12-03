@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "bothpage": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/bin/bothpage.cjs",
+        "mcp"
+      ]
+    }
+  }
+}

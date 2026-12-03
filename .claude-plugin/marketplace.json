@@ -1,0 +1,35 @@
+{
+  "name": "bothpage-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "metadata": {
+    "description": "Get you and your agents on the same page — concise Markdown + Git notes & bidirectional Mind Map.",
+    "version": "0.1.1"
+  },
+  "plugins": [
+    {
+      "name": "bothpage",
+      "source": "./packages/claude-plugin",
+      "description": "Get you and your agents on the same page — concise 30-second notes, 6-rule project doc hygiene & bidirectional Mind Map.",
+      "version": "0.1.1",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com"
+      },
+      "homepage": "https://zhiyuanv.com/bothpage.html",
+      "repository": "https://github.com/zhiyuanvision-lang/BothPage",
+      "category": "productivity",
+      "keywords": [
+        "bothpage",
+        "mcp",
+        "notes",
+        "markdown",
+        "mindmap",
+        "claude-plugin",
+        "cursor-plugin"
+      ]
+    }
+  ]
+}
