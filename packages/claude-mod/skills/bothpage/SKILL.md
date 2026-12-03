@@ -3,7 +3,7 @@ name: bothpage
 description: Concise Markdown + Git notes, hybrid semantic recall, 6-rule doc hygiene, and bidirectional Logical Structure / Mind Map for you and your AI coding agents. Use at session start to recall project context, during work to record concise decisions/bugs/experiments, and before finishing to check docs/ freshness.
 ---
 
-# Bothpage Skill
+# BothPage Skill
 
 > **Get you and your agents on the same page.**
 
@@ -16,7 +16,7 @@ Keep every note readable in under 30 seconds: concise conclusions first, zero fl
    - Daily journal (`journal_append`): `<= 140` characters, 1 line per entry.
    - Atomic notes (`note_add`): `<= 150` Chinese characters or `<= 80` English words, `<= 5` bullets, no raw code blocks (link commits / files instead).
 3. **Human Content Protection**: Never overwrite or delete human-authored paragraphs without approval; `note_update` and `doc_edit` queue proposals automatically when touching human content.
-4. **Project Docs (`docs/`)**: Never create scattered `.md` files in code repositories. Put scratch plans/reports in Bothpage `work/`; only edit `docs/` surgically with `doc_edit` and verify with `doc_check`.
+4. **Project Docs (`docs/`)**: Never create scattered `.md` files in code repositories. Put scratch plans/reports in BothPage `work/`; only edit `docs/` surgically with `doc_edit` and verify with `doc_check`.
 
 ## Local Interactive Mind Map, Hooks & MCP Setup
 

@@ -1,4 +1,4 @@
-# Bothpage — 人机同页的简明 Markdown + Git 笔记与双向思维导图
+# BothPage — 人机同页的简明 Markdown + Git 笔记与双向思维导图
 
 > **Get you and your agents on the same page.**
 

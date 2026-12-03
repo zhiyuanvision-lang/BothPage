@@ -1,7 +1,7 @@
-# Bothpage — Concise Notes & Bidirectional Mind Map for You and Your Agents
+# BothPage — Concise Notes & Bidirectional Mind Map for You and Your Agents
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/BothPage/main/packages/claude-plugin/.claude-plugin/icon.png" width="108" height="108" alt="Bothpage Icon" />
+  <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/BothPage/main/packages/claude-plugin/.claude-plugin/icon.png" width="108" height="108" alt="BothPage Icon" />
 </p>
 
 <p align="center">
@@ -18,11 +18,11 @@
 
 ---
 
-## Why Bothpage?
+## Why BothPage?
 
 Notes are meant for **humans** to recall key points later. When AI coding agents dump 2,000-word walls of text into your repo, nobody reads them — and unread notes equal no notes.
 
-**Bothpage** enforces brevity by design while keeping your Markdown files 100% yours in a standard Git vault (`~/Bothpage`):
+**BothPage** enforces brevity by design while keeping your Markdown files 100% yours in a standard Git vault (`~/Bothpage`):
 
 - **30-Second Atomic Notes**: System-enforced length gates (`<= 140` chars for journal lines; `<= 80` English words / `<= 150` Chinese chars & `<= 5` bullets for notes), duplicate detection, and `supersedes` evolution chains.
 - **Two-Way Markdown ⇄ Mind Map + Clipboard Paste Image**: Switch any note, `_index.md`, or `docs/*.md` between Markdown and an interactive **Logical Structure / Mind Map** with minimal byte-range git diffs and `Ctrl/Cmd+V` `.assets/` image paste.
@@ -58,7 +58,7 @@ npx bothpage app --open
 
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`Bothpage`** in Open VSX or install `bothpage-vscode-0.1.3.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.1.4.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ## 9 MCP Tools
 
@@ -78,7 +78,7 @@ Search **`Bothpage`** in Open VSX or install `bothpage-vscode-0.1.3.vsix` from [
 
 - **100% Local-First**: Plain Markdown + Git on your machine. No cloud lock-in; even if you never buy, reading and searching your vault work forever.
 - **7 Active Usage Days Free Trial**: Only days you actually write count toward the 7-day trial.
-- **One-Time Purchase**: **¥59.9 CNY / $29 USD** lifetime license (independent from other Zhiyuan Vision products).
+- **One-Time Purchase**: **¥59.9 CNY / $29.9 USD**, no expiry and no renewal. Pro is bound to your Yunfan account (independent from other Zhiyuan Vision products).
 
 ---
 

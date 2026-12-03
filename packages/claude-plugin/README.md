@@ -1,4 +1,4 @@
-# Bothpage — Concise Notes & Project Doc Hygiene Skill for Claude
+# BothPage — Concise Notes & Project Doc Hygiene Skill for Claude
 
 > **Get you and your agents on the same page.**
 
