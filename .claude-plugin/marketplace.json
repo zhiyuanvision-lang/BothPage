@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Get you and your agents on the same page — concise Markdown + Git notes & bidirectional Mind Map.",
-    "version": "0.1.2"
+    "version": "0.1.3"
   },
   "plugins": [
     {
       "name": "bothpage",
       "source": "./packages/claude-plugin",
       "description": "Get you and your agents on the same page — concise 30-second notes, 6-rule project doc hygiene & bidirectional Mind Map.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com"
