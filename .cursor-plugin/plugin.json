@@ -1,7 +1,7 @@
 {
   "name": "bothpage",
   "displayName": "Bothpage — Concise Notes & Mind Map",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Concise Markdown + Git notes, offline hybrid recall, and two-way Mind Map for AI coding agents.",
   "homepage": "https://zhiyuanv.com/bothpage.html",
   "repository": "https://github.com/zhiyuanvision-lang/BothPage",
