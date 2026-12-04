@@ -11,9 +11,14 @@
 
 <p align="center">
   <a href="https://zhiyuanv.com/bothpage.html">Website</a> ·
+  <a href="https://www.zhiyuanv.com/bothpage-vs-notion-obsidian.html">BothPage vs Notion / Obsidian</a> ·
   <a href="https://github.com/zhiyuanvision-lang/BothPage/releases/latest">Download Desktop App (macOS / Windows / Linux)</a> ·
   <a href="https://www.npmjs.com/package/bothpage-mcp">npm (bothpage-mcp)</a> ·
   <a href="https://open-vsx.org/extension/bothpage/bothpage-vscode">Open VSX</a>
+</p>
+
+<p align="center">
+  <img src="https://www.zhiyuanv.com/bothpage-demo-en.gif" width="840" alt="BothPage — Co-Maintained Notes & Agent Memory Demo" />
 </p>
 
 ---
@@ -29,7 +34,22 @@ Great online docs work well for team wikis, yet fall short inside daily AI codin
 
 ## Quick Start
 
-### 1. Desktop App (macOS / Windows / Linux)
+### 1. One-Command CLI & Agent Setup (Claude Code / Cursor / Codex / Antigravity / DeepSeek Harness)
+
+```bash
+npx -y bothpage@latest init
+npx -y bothpage-mcp@latest install --claude
+dsh plugin --profile web add dsh-bothpage
+```
+
+Quick 1-line journal capture (`<= 140` chars) or launch the local workspace UI:
+
+```bash
+npx bothpage "Switched warmup steps from 500 to 2000; loss spike disappeared"
+npx bothpage app --open
+```
+
+### 2. Desktop App (macOS / Windows / Linux)
 
 Download the signed & notarized installer from [GitHub Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest) or via Homebrew on macOS:
 
@@ -37,25 +57,9 @@ Download the signed & notarized installer from [GitHub Releases](https://github.
 brew install --cask zhiyuanvision-lang/tap/bothpage
 ```
 
-### 2. CLI & One-Click Agent Setup (Claude Code / Cursor / Codex / Antigravity / DeepSeek)
-
-```bash
-# Initialize ~/Bothpage vault & wire MCP + lifecycle hooks for your current repo
-npx -y bothpage@latest init
-
-# Or install globally for Claude Code
-npx -y bothpage-mcp@latest install --claude
-
-# Quick 1-line journal capture (<= 140 chars)
-npx bothpage "Switched warmup steps from 500 to 2000; loss spike disappeared"
-
-# Launch the BothPage workspace in browser
-npx bothpage app --open
-```
-
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.2.2.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.2.3.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ### 4. How to Write in the Input Box (Zero-Filing Capture)
 

@@ -2,6 +2,8 @@
 
 > **为写代码的开发者与跑实验的算法研究员而生——让你和 AI Agent 真正维护同一份笔记。**
 
+![BothPage 实录演示](https://www.zhiyuanv.com/bothpage-demo-zh.gif)
+
 为什么 Notion、飞书、Google Docs 等优秀的在线文档，在 AI 编程与算法科研工作流里依然不够用？
 
 1. **IDE 原生直通 vs. 浏览器孤岛（零复制粘贴，自动防踩坑）**：在线文档锁在网页和私有富文本里，Claude Code / Cursor / Antigravity / DeepSeek 读不到代码仓之外的架构背景与历史失败实验。BothPage 采用 **100% 本机纯 Markdown + Git（`~/Bothpage`）**，Agent 每次开工毫秒级混合检索自动 `recall` 过往架构取舍、调参结论与 `TODO`，不再重复试错。

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3 (2026-12-04)
+
+- Keyword-indexed Official MCP Registry ID (`io.github.zhiyuanvision-lang/bothpage-markdown-notes-agent-memory`), Cline one-click `llms-install.md`, and root Codex / Cursor / MCP manifests for marketplace discovery.
+- Store conversion & onboarding upgrade: real-UI bilingual animated demo GIFs, interactive 3-step VS Code walkthrough, gentle 5-star review / GitHub Star prompt, and fixed multi-line sidecar URL detection in the VS Code sidebar.
+- Added WorkBuddy (`bothpage-workbuddy`), Qoder plugin (`bothpage-qoder`), and Qoder single-skill submission bundle (`bothpage-qoder-skill`) alongside Yunfan cross-promotion integration.
+
 ## 0.2.2 (2026-12-04)
 
 - Marketplace ASO & positioning upgrade: unified high-BM25 display titles (`Markdown Notes & Agent Memory · BothPage` / `AI 研发与实验笔记 · BothPage`), sharpened search keywords, and added first-screen differentiation against cloud docs (Notion / Feishu / Google Docs) for developers & ML researchers co-maintaining notes with AI agents.

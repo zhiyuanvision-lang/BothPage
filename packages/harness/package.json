@@ -1,6 +1,6 @@
 {
   "name": "dsh-bothpage",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
   "type": "module",
   "homepage": "https://zhiyuanv.com/bothpage.html",

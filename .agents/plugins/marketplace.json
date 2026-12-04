@@ -1,0 +1,15 @@
+{
+  "name": "bothpage-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "bothpage",
+      "source": "./",
+      "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
+      "version": "0.2.3"
+    }
+  ]
+}
