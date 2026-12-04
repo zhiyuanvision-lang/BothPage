@@ -1,13 +1,13 @@
 ---
 name: bothpage
-description: Concise Markdown + Git notes, hybrid semantic recall, 6-rule doc hygiene, and bidirectional Logical Structure / Mind Map for you and your AI coding agents. Use at session start to recall project context, when explicitly asked by the user to record concise notes/plans, and before finishing to check docs/ freshness.
+description: Local Markdown + Git notes & agent memory co-maintained by developers, ML researchers, and AI coding agents — offline hybrid semantic recall, 30-second pyramid notes, and 6-rule project doc hygiene. Use at session start to recall project context, when explicitly asked by the user to record concise notes/plans/experiments, and before finishing to check docs/ freshness.
 ---
 
 # BothPage Skill
 
 > **Get you and your agents on the same page.**
 
-Keep every note readable in under 30 seconds: concise conclusions first, zero fluff, backed by plain local Markdown + Git (`~/Bothpage`).
+Keep every engineering decision and ML experiment note readable in under 30 seconds: concise conclusions first, zero fluff, co-maintained in plain local Markdown + Git (`~/Bothpage`).
 
 ## Core Rules for Agents
 
@@ -20,9 +20,9 @@ Keep every note readable in under 30 seconds: concise conclusions first, zero fl
 4. **Human Content Protection**: Never overwrite or delete human-authored paragraphs without approval; `note_update` and `doc_edit` queue proposals automatically when touching human content.
 5. **Project Docs (`docs/`)**: Never create scattered `.md` files in code repositories. When asked to save scratch plans/reports, put them in BothPage `work/`; only edit `docs/` surgically with `doc_edit` when asked and verify with `doc_check`.
 
-## Local Interactive Mind Map, Hooks & MCP Setup
+## Local Vault, Hooks & MCP Setup
 
-To enable local MCP tools (`recall`, `journal_append`, `note_add`, `note_search`, `doc_check`, `doc_edit`, `asset_add`), lifecycle hooks, and the bidirectional Markdown ⇄ Mind Map panel in Claude Code, run:
+To enable local MCP tools (`recall`, `journal_append`, `note_add`, `note_search`, `doc_check`, `doc_edit`, `asset_add`), lifecycle hooks, and the editorial workspace panel in Claude Code, run:
 
 ```bash
 npx -y bothpage-mcp@latest install --claude

@@ -1,8 +1,8 @@
 {
   "name": "bothpage",
-  "displayName": "BothPage — Concise Notes & Project Doc Hygiene",
-  "version": "0.2.1",
-  "description": "Get you and your agents on the same page: concise 30-second notes, 6-rule project doc hygiene, and Markdown ⇄ Mind Map.",
+  "displayName": "Markdown Notes & Agent Memory · BothPage",
+  "version": "0.2.2",
+  "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",
@@ -17,15 +17,21 @@
   "license": "SEE LICENSE IN LICENSE.md",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
-    "bothpage",
-    "notes",
-    "markdown",
-    "mindmap",
-    "documentation",
+    "markdown-notes",
+    "agent-memory",
+    "ai-notes",
+    "developer-notes",
+    "research-notes",
+    "experiment-log",
+    "knowledge-base",
+    "mcp-server",
     "claude-code",
     "cursor",
     "codex",
-    "research"
+    "notion-alternative",
+    "obsidian",
+    "documentation",
+    "bothpage"
   ],
   "skills": "./skills/"
 }

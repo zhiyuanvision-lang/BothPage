@@ -5,15 +5,15 @@
     "email": "contact@zhiyuanv.com"
   },
   "metadata": {
-    "description": "Get you and your agents on the same page — concise Markdown + Git notes & bidirectional Mind Map.",
-    "version": "0.2.1"
+    "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
+    "version": "0.2.2"
   },
   "plugins": [
     {
       "name": "bothpage",
       "source": "./packages/claude-plugin",
-      "description": "Get you and your agents on the same page — concise 30-second notes, 6-rule project doc hygiene & bidirectional Mind Map.",
-      "version": "0.2.1",
+      "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
+      "version": "0.2.2",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com"
@@ -22,13 +22,21 @@
       "repository": "https://github.com/zhiyuanvision-lang/BothPage",
       "category": "productivity",
       "keywords": [
-        "bothpage",
-        "mcp",
-        "notes",
-        "markdown",
-        "mindmap",
-        "claude-plugin",
-        "cursor-plugin"
+        "markdown-notes",
+        "agent-memory",
+        "ai-notes",
+        "developer-notes",
+        "research-notes",
+        "experiment-log",
+        "knowledge-base",
+        "mcp-server",
+        "claude-code",
+        "cursor",
+        "codex",
+        "notion-alternative",
+        "obsidian",
+        "documentation",
+        "bothpage"
       ]
     }
   ]

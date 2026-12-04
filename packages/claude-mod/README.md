@@ -1,12 +1,12 @@
-# BothPage — Concise Notes & Bidirectional Mind Map for You and Your Agents
+# Markdown Notes & Agent Memory · BothPage
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/BothPage/main/packages/claude-plugin/.claude-plugin/icon.png" width="108" height="108" alt="BothPage Icon" />
 </p>
 
 <p align="center">
-  <strong>Get you and your agents on the same page.</strong><br/>
-  Concise Markdown + Git notes, offline hybrid semantic recall, 6-rule doc hygiene, and real-time Markdown ⇄ Logical Structure / Mind Map sync for Claude Code, Cursor, Codex, Antigravity &amp; DeepSeek Harness.
+  <strong>Built for developers and ML researchers — let you and your AI agents maintain the same notes.</strong><br/>
+  100% local Markdown + Git vault co-maintained with Claude Code, Cursor, Codex, Antigravity &amp; DeepSeek Harness: zero-filing capture, offline hybrid semantic recall, 30-second pyramid insights, and human-approved edits.
 </p>
 
 <p align="center">
@@ -18,19 +18,14 @@
 
 ---
 
-## Why BothPage?
+## Why BothPage Instead of Cloud Docs (Notion / Feishu / Google Docs)?
 
-Notes are meant for **humans** to recall key points later. When AI coding agents dump 2,000-word walls of text into your repo, nobody reads them — and unread notes equal no notes.
+Great online docs work well for team wikis, yet fall short inside daily AI coding and ML research workflows:
 
-**BothPage** enforces brevity by design while keeping your Markdown files 100% yours in a standard Git vault (`~/Bothpage`):
-
-- **Zero-Filing Universal Capture**: Type naturally in the bottom composer (`⌥Space` / `⌘K`) without pre-selecting a project or folder — live intent preview routes `TODO P0` plans, open architecture questions, decisions, and daily logs to the right project automatically.
-- **Zero Extra API Cost (Piggybacks on Your IDE Agent)**: Standalone AI note apps can't deeply organize notes unless you supply an API key or pay for another model subscription. Because BothPage connects to Claude Code, Cursor, Codex, and Antigravity, complex long thoughts land in milliseconds via local rules + offline embeddings and queue for refinement — the next time you start work (`recall`) in your IDE, your flagship coding model consolidates scattered optimization ideas into your project plan for zero extra API spend.
-- **30-Second Concise Atomic Notes（30 秒精炼原子笔记）**: System-enforced brevity gates — one-line conclusion + `<= 5` bullets (`<= 80` English words / `<= 150` Chinese chars; `<= 140` chars for journal lines), duplicate detection, and `supersedes` evolution chains. Agent-friendly plain `YAML + Markdown` on disk; clean editorial document cards on screen.
-- **Two-Way Markdown ⇄ Mind Map + Clipboard Paste Image**: Switch any note, `_index.md`, or `docs/*.md` between Markdown and an interactive **Logical Structure / Mind Map** with minimal byte-range git diffs and `Ctrl/Cmd+V` `.assets/` image paste.
-- **Recall Without Remembering Keywords**: Offline BM25 + multilingual vector hybrid search, context filters (time / project / agent / git commit), backlinks, and automatic `recall` injection at agent session start.
-- **Human Sovereignty (R4 & R5)**: Every write carries a `Bothpage-Author` git trailer; agents can append logs and draft notes, but modifying human-written content requires your 1-click approval.
-- **Clean Code Repos**: Stops agents from littering scattered `.md` files across your repo; enforces 6 scan-friendly structure rules and `covers:` code-freshness checks on `docs/`.
+1. **IDE-Native Co-Maintenance vs. Browser Silos (Zero Copy-Paste, No Repeated Dead Ends)**: Cloud docs lock context inside browser tabs and proprietary block JSON where coding agents cannot reliably read architectural trade-offs or past failed ablations. BothPage lives locally in plain **Markdown + Git (`~/Bothpage`)** right beside your IDE — at every session start, offline BM25 + multilingual vector search automatically `recall`s prior architecture decisions, hyperparameter findings, and `TODO`s so agents stop repeating failed experiments.
+2. **30-Second Pyramid Contract vs. Unread AI Wall-of-Text Graveyards**: Online docs grow bloated over time, and dumping 2,000-word AI summaries makes them unreadable. BothPage enforces **"1-line conclusion + `<= 5` bullets"** (`<= 80` English words / `<= 150` Chinese chars): jot quick observations with 1-click AI polish and paste training-curve screenshots straight from clipboard (`.assets/`); agents self-polish out filler before writing, and **any edit touching human-authored paragraphs requires your 1-click approval**.
+3. **Zero-Filing Capture vs. Nested Folder Overhead**: Never switch to a browser to pick a workspace or create nested folders first. Type natural language in the bottom composer (`TODO P0` plans, loss-spike notes, paper tricks, or architecture questions) — BothPage detects your active repository/project automatically while keeping clean editorial document cards on screen and Git-friendly `YAML + Markdown` on disk.
+4. **Clean Code Repositories**: Stops agents from littering scattered `.md` scratch files across your code repo; enforces 6 scan-reading rules and `covers:` code-freshness checks on `docs/`.
 
 ## Quick Start
 
@@ -54,13 +49,13 @@ npx -y bothpage-mcp@latest install --claude
 # Quick 1-line journal capture (<= 140 chars)
 npx bothpage "Switched warmup steps from 500 to 2000; loss spike disappeared"
 
-# Launch the bidirectional Markdown ⇄ Mind Map workspace in browser
+# Launch the BothPage workspace in browser
 npx bothpage app --open
 ```
 
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.2.1.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.2.2.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ### 4. How to Write in the Input Box (Zero-Filing Capture)
 

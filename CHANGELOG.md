@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.2 (2026-12-04)
+
+- Marketplace ASO & positioning upgrade: unified high-BM25 display titles (`Markdown Notes & Agent Memory · BothPage` / `AI 研发与实验笔记 · BothPage`), sharpened search keywords, and added first-screen differentiation against cloud docs (Notion / Feishu / Google Docs) for developers & ML researchers co-maintaining notes with AI agents.
+- VS Code & Open VSX bilingual localization: added single-language `package.nls.json` (EN) and `package.nls.zh-cn.json` (zh-CN), `AI` primary category, 26 high-intent search tags, and full marketplace README packaging.
+
 ## 0.2.1 (2026-12-04)
 
 - Zero-filing bottom composer & smart routing: jot down Today's P0–P3 plans, open architecture ideas, decisions, or daily logs without pre-selecting a folder; sibling monorepo packages are discovered automatically with typo-tolerant inline project & priority pickers.
