@@ -2,16 +2,18 @@
 
 > **Built for developers and ML researchers — let you and your AI agents maintain the same notes.**
 
-Unlike cloud docs (Notion / Google Docs) cut off from your IDE, BothPage guides Claude to co-maintain concise, 30-second-readable Markdown + Git engineering and research notes, recall prior decisions and failed experiments before repeating work, keep repository `docs/` free of scattered `.md` clutter, and protect human-authored content.
+Unlike cloud docs (Notion / Google Docs) cut off from your IDE, BothPage guides Claude to co-maintain concise, 30-second-readable Markdown + Git engineering and research notes (`~/Bothpage`), check prior decisions and failed ablations before repeating work, keep code repository `docs/` free of scattered `.md` clutter, and protect human-authored paragraphs.
 
-## Enable Local MCP Server, Hooks & Workspace
+## Key Capabilities
 
-To enable the local `~/Bothpage` Git vault, all 9 MCP tools (`recall`, `journal_append`, `note_add`, `note_search`, `doc_check`, `doc_edit`, `asset_add`), lifecycle hooks, and the editorial workspace UI, run:
+- **30-Second Pyramid Notes**: 1-sentence conclusion + `<= 5` concise bullets (`<= 80` English words / `<= 150` Chinese characters) and `<= 140`-character daily logs.
+- **Human-Authored Content Guard**: Preserves human-written observations and requires explicit confirmation before modifying human paragraphs.
+- **Repository `docs/` Hygiene**: Prevents scattered scratch `.md` files in repositories and keeps `docs/*.md` scannable.
 
-```bash
-npx -y bothpage-mcp@latest install --claude
-```
+## Privacy & Local Processing
 
-- Website: https://zhiyuanv.com/bothpage.html
-- Documentation: https://github.com/zhiyuanvision-lang/BothPage#readme
-- Privacy Policy: https://zhiyuanv.com/software.html#privacy
+100% local, zero-telemetry skill package: this Claude Directory skill ships only declarative Markdown instructions, executes no background code, makes zero external network calls, and sends no usage data off-platform. Your Markdown notes, repository `docs/`, and file paths stay strictly on your computer.
+
+- **Website & Guide**: https://zhiyuanv.com/bothpage.html
+- **Documentation**: https://github.com/zhiyuanvision-lang/BothPage#readme
+- **Privacy Policy**: https://zhiyuanv.com/software.html#privacy

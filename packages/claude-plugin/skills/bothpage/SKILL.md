@@ -1,9 +1,9 @@
 ---
 name: bothpage
-description: Local Markdown + Git notes & agent memory co-maintained by developers, ML researchers, and AI coding agents — offline hybrid semantic recall, 30-second pyramid notes, and 6-rule project doc hygiene. Use at session start to recall project context, when explicitly asked by the user to record concise notes/plans/experiments, and before finishing to check docs/ freshness.
+description: Local Markdown + Git notes & agent memory co-maintained by developers, ML researchers, and AI coding agents — 30-second pyramid notes, session context recall from local Markdown indexes, and 6-rule project doc hygiene. Use at session start to inspect project notes, when explicitly asked by the user to record concise notes/plans/experiments, and before finishing to check docs/ structure.
 ---
 
-# BothPage Skill
+# BothPage — Co-Maintained Markdown + Git Notes & Doc Hygiene
 
 > **Get you and your agents on the same page.**
 
@@ -11,19 +11,15 @@ Keep every engineering decision and ML experiment note readable in under 30 seco
 
 ## Core Rules for Agents
 
-1. **Session Start**: Call `recall` (or read `_index.md`) to load project status, active todos, and prior decisions/experiments before repeating past investigations.
-2. **Explicit User Request Only for Writes**: Call `note_add` or `journal_append` **ONLY** when the user explicitly asks you to record, save, or log something. Never auto-create notes unprompted after routine Q&A, debugging, or bug fixes.
-3. **Self-Polish Before Writing (Concise Pyramid Notes Only)**:
-   - Before calling `note_add` or `journal_append`, always synthesize and polish the wording yourself into crisp, conclusion-first engineering prose (accurate proper-noun casing, zero process filler like "I have successfully / First / After investigating").
-   - Daily journal (`journal_append`): `<= 140` characters, 1 line per entry.
-   - Atomic notes (`note_add`): `<= 150` Chinese characters or `<= 80` English words, `<= 5` bullets, no raw code blocks (link commits / files instead).
-4. **Human Content Protection**: Never overwrite or delete human-authored paragraphs without approval; `note_update` and `doc_edit` queue proposals automatically when touching human content.
-5. **Project Docs (`docs/`)**: Never create scattered `.md` files in code repositories. When asked to save scratch plans/reports, put them in BothPage `work/`; only edit `docs/` surgically with `doc_edit` when asked and verify with `doc_check`.
+1. **Session Start Context**: Before repeating past investigations, check the project's local note index (`~/Bothpage/projects/<slug>/_index.md` if present) to load prior architectural decisions, active `TODO`s, and verified or ruled-out experiments.
+2. **Explicit User Request Only for Writes**: Write notes or daily journal entries **ONLY** when the user explicitly asks to record, save, or log something. Never auto-create notes unprompted after routine Q&A, debugging, or bug fixes.
+3. **Self-Polish Into 30-Second Pyramid Notes**:
+   - Synthesize into crisp, conclusion-first engineering prose with accurate proper-noun casing and zero process filler ("I have investigated / First / Successfully").
+   - **Daily journal** (`~/Bothpage/journal/YYYY-MM-DD.md`): `<= 140` characters, 1 timestamped bullet per entry.
+   - **Atomic notes** (`decision`, `bug`, `experiment`, `paper`, `idea`, `til`, `todo`): 1-sentence conclusion + `<= 5` bullets (`<= 150` Chinese characters or `<= 80` English words), linking commits/files instead of pasting raw code blocks.
+4. **Human Content Protection**: Never silently overwrite or delete human-authored paragraphs; propose edits clearly for user confirmation when touching human-written sections.
+5. **Clean Code Repositories (`docs/` Hygiene)**: Never scatter temporary `.md` scratch files in code repositories (place working plans under `~/Bothpage/work/`). Keep `docs/*.md` structured with a top summary blockquote, scannable headings, tables/lists over walls of text, and accurate relative file links.
 
-## Local Vault, Hooks & MCP Setup
+## Documentation
 
-To enable local MCP tools (`recall`, `journal_append`, `note_add`, `note_search`, `doc_check`, `doc_edit`, `asset_add`), lifecycle hooks, and the editorial workspace panel in Claude Code, run:
-
-```bash
-npx -y bothpage-mcp@latest install --claude
-```
+Full vault layout, 30-second note specification, and workspace guide: https://zhiyuanv.com/bothpage.html
