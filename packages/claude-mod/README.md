@@ -58,7 +58,7 @@ npx bothpage app --open
 
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.1.4.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.2.0.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ## 9 MCP Tools
 

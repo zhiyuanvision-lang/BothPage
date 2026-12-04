@@ -1,6 +1,6 @@
 {
   "name": "dsh-bothpage",
-  "version": "0.1.4",
+  "version": "0.2.0",
   "description": "Get you and your agents on the same page: concise Markdown + Git notes, offline semantic recall, and two-way Markdown ⇄ Mind Map.",
   "type": "module",
   "homepage": "https://zhiyuanv.com/bothpage.html",

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (2026-12-04)
+
+- The desktop app now follows your editor: the VS Code / Cursor / Antigravity extension tells it which project you are working on (on startup, window focus and workspace change), and the app opens on that project instead of always `inbox`.
+- Jump both ways: the extension's new `BothPage: Open in Desktop App` command (also on the panel title) brings up the desktop app on the current project, and the desktop project page has `Open in Cursor / Antigravity / VS Code`, which opens the project's repository in the editor you came from.
+- When the desktop app and editor panels run at the same time, only one of them runs the automatic git sync per interval.
+- The shared runtime used by MCP and hooks (`~/.bothpage/runtime`) is upgraded automatically by a newer desktop app or extension, and editor configs use a node path that survives Homebrew upgrades; the Cursor stop hook is rewritten instead of left stale.
+- DeepSeek Harness: the BothPage panel opens again in Harness 0.2.2 (it had no entry in the New Tab menu, used a retired slot, and could not find its web UI).
+- CLI: `bothpage --version` prints the version, `bothpage <tool> --help` prints the tool's arguments, and other unknown options are refused instead of being written to the journal.
+
 ## 0.1.4 (2026-12-04)
 
 - Signed-in Pro users are no longer locked out of writes in the MCP server, hooks and CLI: they refresh Pro from the account by themselves (`bothpage license sync` does it on demand).
