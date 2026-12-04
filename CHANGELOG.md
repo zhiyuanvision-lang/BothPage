@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.1 (2026-12-04)
+
+- Zero-filing bottom composer & smart routing: jot down Today's P0–P3 plans, open architecture ideas, decisions, or daily logs without pre-selecting a folder; sibling monorepo packages are discovered automatically with typo-tolerant inline project & priority pickers.
+- Editorial Document View & full-height sidebar: replaced split mind-map clutter and redundant top bar with clean editorial cards, breadcrumbs, structured property pills, inline editable bullets/topics, and synchronized dark/light popovers.
+- Three-scenario AI polish workflow: 1-paste DeepSeek (`deepseek-chat`) setup for instant in-place draft polish and Agent Inbox / Document re-polish (with offline millisecond heuristic fallback), plus pre-write self-polish rules for IDE agents.
+- Canonical project topic docs & staged review: `doc_edit` merges updates into topic docs via reviewable staged drafts, and fixed macOS Tauri sidecar multi-line startup output parsing.
+
 ## 0.2.0 (2026-12-04)
 
 - The desktop app now follows your editor: the VS Code / Cursor / Antigravity extension tells it which project you are working on (on startup, window focus and workspace change), and the app opens on that project instead of always `inbox`.

@@ -1,6 +1,6 @@
 ---
 name: bothpage
-description: Concise Markdown + Git notes, hybrid semantic recall, 6-rule doc hygiene, and bidirectional Logical Structure / Mind Map for you and your AI coding agents. Use at session start to recall project context, during work to record concise decisions/bugs/experiments, and before finishing to check docs/ freshness.
+description: Concise Markdown + Git notes, hybrid semantic recall, 6-rule doc hygiene, and bidirectional Logical Structure / Mind Map for you and your AI coding agents. Use at session start to recall project context, when explicitly asked by the user to record concise notes/plans, and before finishing to check docs/ freshness.
 ---
 
 # BothPage Skill
@@ -12,11 +12,13 @@ Keep every note readable in under 30 seconds: concise conclusions first, zero fl
 ## Core Rules for Agents
 
 1. **Session Start**: Call `recall` (or read `_index.md`) to load project status, active todos, and prior decisions/experiments before repeating past investigations.
-2. **Concise Notes Only**:
+2. **Explicit User Request Only for Writes**: Call `note_add` or `journal_append` **ONLY** when the user explicitly asks you to record, save, or log something. Never auto-create notes unprompted after routine Q&A, debugging, or bug fixes.
+3. **Self-Polish Before Writing (Concise Pyramid Notes Only)**:
+   - Before calling `note_add` or `journal_append`, always synthesize and polish the wording yourself into crisp, conclusion-first engineering prose (accurate proper-noun casing, zero process filler like "I have successfully / First / After investigating").
    - Daily journal (`journal_append`): `<= 140` characters, 1 line per entry.
    - Atomic notes (`note_add`): `<= 150` Chinese characters or `<= 80` English words, `<= 5` bullets, no raw code blocks (link commits / files instead).
-3. **Human Content Protection**: Never overwrite or delete human-authored paragraphs without approval; `note_update` and `doc_edit` queue proposals automatically when touching human content.
-4. **Project Docs (`docs/`)**: Never create scattered `.md` files in code repositories. Put scratch plans/reports in BothPage `work/`; only edit `docs/` surgically with `doc_edit` and verify with `doc_check`.
+4. **Human Content Protection**: Never overwrite or delete human-authored paragraphs without approval; `note_update` and `doc_edit` queue proposals automatically when touching human content.
+5. **Project Docs (`docs/`)**: Never create scattered `.md` files in code repositories. When asked to save scratch plans/reports, put them in BothPage `work/`; only edit `docs/` surgically with `doc_edit` when asked and verify with `doc_check`.
 
 ## Local Interactive Mind Map, Hooks & MCP Setup
 
