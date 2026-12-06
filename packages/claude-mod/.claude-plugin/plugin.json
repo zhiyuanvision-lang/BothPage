@@ -1,7 +1,7 @@
 {
   "name": "bothpage",
   "displayName": "Markdown Notes & Agent Memory · BothPage",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
   "author": {
     "name": "Zhiyuan Vision",

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.4 (2026-12-06)
+
+- Zero-setup interactive onboarding demo across Today empty-vault view, DeepSeek Harness first-run welcome pill (`dsh-bothpage:demo`), VS Code extension, and CLI `install` quick-try guide — preview 30-second pyramid notes and P0 smart capture without consuming trial usage days.
+- Personalized 7-usage-day trial expiry Value Recap (`opens` active days & `edits` concise notes/logs) across the upgrade dialog, account panel, VS Code status bar, and DeepSeek Harness returning-user bar (with local reading and hybrid search remaining free forever), plus automated WorkBuddy skill bundle packaging.
+
 ## 0.2.3 (2026-12-04)
 
 - Keyword-indexed Official MCP Registry ID (`io.github.zhiyuanvision-lang/bothpage-markdown-notes-agent-memory`), Cline one-click `llms-install.md`, and root Codex / Cursor / MCP manifests for marketplace discovery.
