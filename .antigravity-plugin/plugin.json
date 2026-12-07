@@ -1,0 +1,37 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "bothpage",
+  "displayName": "Markdown Notes & Agent Memory · BothPage",
+  "version": "0.2.4",
+  "description": "Local Markdown + Git notes co-maintained by devs, ML researchers & AI agents right in your IDE.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use BothPage in the current workspace",
+    "Run BothPage on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/bothpage.html",
+  "repository": "https://github.com/zhiyuanvision-lang/BothPage",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "markdown-notes",
+    "agent-memory",
+    "ai-notes",
+    "developer-notes",
+    "research-notes",
+    "experiment-log",
+    "knowledge-base",
+    "mcp-server",
+    "claude-code",
+    "cursor",
+    "codex",
+    "notion-alternative",
+    "obsidian",
+    "documentation",
+    "bothpage"
+  ]
+}
