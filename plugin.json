@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bothpage",
   "displayName": "Markdown Notes & Agent Memory · BothPage",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Local Markdown + Git notes co-maintained by devs, ML researchers & AI agents right in your IDE.",
   "author": {
     "name": "Zhiyuan Vision",

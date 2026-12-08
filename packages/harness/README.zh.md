@@ -2,7 +2,7 @@
 
 > **为写代码的开发者与跑实验的算法研究员而生——让你和 AI Agent 真正维护同一份笔记。**
 
-![BothPage 实录演示](https://www.zhiyuanv.com/bothpage-demo-zh.gif)
+![BothPage 实录演示](https://www.zhiyuanv.com/gifs/demo-bothpage-zh.gif)
 
 为什么 Notion、飞书、Google Docs 等优秀的在线文档，在 AI 编程与算法科研工作流里依然不够用？
 

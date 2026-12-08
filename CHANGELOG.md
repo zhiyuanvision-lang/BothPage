@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 (2026-12-08)
+
+- Demo GIFs of the real interface on the project page and in the editor extension's README, with Features and Example sections.
+- Installing from the Cursor marketplace or the repository now brings the MCP server and icon with it.
+
 ## 0.3.0 (2026-12-08)
 
 - Redesigned desktop UI (cards, three-band modals, compact lists) plus a recoverable 30-day Trash with undo toast, a ⌘K command palette (⌘L focuses the capture bar), and guided New Note templates with a live length budget.
