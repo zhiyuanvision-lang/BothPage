@@ -12,7 +12,7 @@ Keep every engineering decision and ML experiment note readable in under 30 seco
 ## Core Rules for Agents
 
 1. **Session Start**: Call `recall` (or read `_index.md`) to load project status, active todos, and prior decisions/experiments before repeating past investigations.
-2. **Explicit User Request Only for Writes**: Call `note_add` or `journal_append` **ONLY** when the user explicitly asks you to record, save, or log something. Never auto-create notes unprompted after routine Q&A, debugging, or bug fixes.
+2. **Explicit User Instruction Only for Writes**: Call `note_add` or `journal_append` **ONLY** when the user explicitly asks you to record a note, save a decision/plan to notes/BothPage, or log progress. Never auto-create notes or journal entries after routine Q&A, debugging, bug fixes, or releases — and never piggyback BothPage writes when asked only to update code, CI checks, or rule files (`AGENTS.md` / `CLAUDE.md`).
 3. **Self-Polish Before Writing (Concise Pyramid Notes Only)**:
    - Before calling `note_add` or `journal_append`, always synthesize and polish the wording yourself into crisp, conclusion-first engineering prose (accurate proper-noun casing, zero process filler like "I have successfully / First / After investigating").
    - Daily journal (`journal_append`): `<= 140` characters, 1 line per entry.

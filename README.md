@@ -1,7 +1,5 @@
 # Markdown Notes & Agent Memory · BothPage
 
-[![zhiyuanvision-lang/BothPage MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/BothPage/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/BothPage)
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/zhiyuanvision-lang/BothPage/main/packages/claude-plugin/.claude-plugin/icon.png" width="108" height="108" alt="BothPage Icon" />
 </p>
@@ -61,7 +59,7 @@ brew install --cask zhiyuanvision-lang/tap/bothpage
 
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.2.4.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.3.0.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ### 4. How to Write in the Input Box (Zero-Filing Capture)
 

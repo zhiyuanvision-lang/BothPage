@@ -3,7 +3,7 @@
   "name": "io.github.zhiyuanvision-lang/bothpage-markdown-notes-agent-memory",
   "title": "Markdown Notes & Agent Memory · BothPage",
   "description": "Local Markdown + Git notes co-maintained by devs, ML researchers & AI agents right in your IDE.",
-  "version": "0.2.4",
+  "version": "0.3.0",
   "websiteUrl": "https://zhiyuanv.com/bothpage.html",
   "icons": [
     {
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "bothpage-mcp",
-      "version": "0.2.4",
+      "version": "0.3.0",
       "transport": {
         "type": "stdio"
       },

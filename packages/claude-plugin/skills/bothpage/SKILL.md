@@ -12,7 +12,7 @@ Keep every engineering decision and ML experiment note readable in under 30 seco
 ## Core Rules for Agents
 
 1. **Session Start Context**: Before repeating past investigations, check the project's local note index (`~/Bothpage/projects/<slug>/_index.md` if present) to load prior architectural decisions, active `TODO`s, and verified or ruled-out experiments.
-2. **Explicit User Request Only for Writes**: Write notes or daily journal entries **ONLY** when the user explicitly asks to record, save, or log something. Never auto-create notes unprompted after routine Q&A, debugging, or bug fixes.
+2. **Explicit User Instruction Only for Writes**: Write notes or daily journal entries **ONLY** when the user explicitly asks to record a note, save a decision/plan to notes/BothPage, or log progress. Never auto-create notes or journal entries after routine Q&A, debugging, bug fixes, or releases — and never piggyback BothPage writes when asked only to update code or rule files (`AGENTS.md` / `CLAUDE.md`).
 3. **Self-Polish Into 30-Second Pyramid Notes**:
    - Synthesize into crisp, conclusion-first engineering prose with accurate proper-noun casing and zero process filler ("I have investigated / First / Successfully").
    - **Daily journal** (`~/Bothpage/journal/YYYY-MM-DD.md`): `<= 140` characters, 1 timestamped bullet per entry.

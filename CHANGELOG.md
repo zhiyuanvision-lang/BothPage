@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0 (2026-12-08)
+
+- Redesigned desktop UI (cards, three-band modals, compact lists) plus a recoverable 30-day Trash with undo toast, a ⌘K command palette (⌘L focuses the capture bar), and guided New Note templates with a live length budget.
+- Natural-language todo scheduling and due dates (tomorrow / next week / Fri / someday / MM-DD), Upcoming list, a morning Daily Briefing card, and an end-of-day Shutdown Review that rolls todos forward and logs the day.
+- Agent transparency and speed: preview exactly what `recall` injects (Agent View), review Agent writes grouped by session (approve or trash in one click), pin key conclusions into recall, pin projects, saved search/timeline views, and j/k/x/? keyboard navigation.
+
 ## 0.2.4 (2026-12-06)
 
 - Zero-setup interactive onboarding demo across Today empty-vault view, DeepSeek Harness first-run welcome pill (`dsh-bothpage:demo`), VS Code extension, and CLI `install` quick-try guide — preview 30-second pyramid notes and P0 smart capture without consuming trial usage days.

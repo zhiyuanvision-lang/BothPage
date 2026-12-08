@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "bothpage-mcp@0.2.4",
+        "bothpage-mcp@0.3.0",
         "mcp"
       ]
     }
