@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 (2026-12-09)
+
+- Diary, agent dispatch, an editable activity log and upcoming tasks, with one capture route for all of them.
+- Store listings now share one source (listing.json): the title "Markdown Notes & Agent Memory · BothPage", core capabilities, and the same search keywords on every host.
+
 ## 0.3.1 (2026-12-08)
 
 - Demo GIFs of the real interface on the project page and in the editor extension's README, with Features and Example sections.

@@ -33,7 +33,7 @@
 
 Great online docs work well for team wikis, yet fall short inside daily AI coding and ML research workflows:
 
-1. **IDE-Native Co-Maintenance vs. Browser Silos (Zero Copy-Paste, No Repeated Dead Ends)**: Cloud docs lock context inside browser tabs and proprietary block JSON where coding agents cannot reliably read architectural trade-offs or past failed ablations. BothPage lives locally in plain **Markdown + Git (`~/Bothpage`)** right beside your IDE — at every session start, offline BM25 + multilingual vector search automatically `recall`s prior architecture decisions, hyperparameter findings, and `TODO`s so agents stop repeating failed experiments.
+1. **IDE-Native Co-Maintenance vs. Browser Silos (Zero Copy-Paste, No Repeated Dead Ends)**: Cloud docs lock context inside browser tabs and proprietary block JSON where coding agents cannot reliably read architectural trade-offs or past failed ablations. BothPage lives locally in plain **Markdown + Git (`~/Bothpage`)** right beside your IDE — at every session start, offline BM25 + vector search (including mixed Chinese–English queries) automatically `recall`s prior architecture decisions, hyperparameter findings, and `TODO`s so agents stop repeating failed experiments.
 2. **30-Second Pyramid Contract vs. Unread AI Wall-of-Text Graveyards**: Online docs grow bloated over time, and dumping 2,000-word AI summaries makes them unreadable. BothPage enforces **"1-line conclusion + `<= 5` bullets"** (`<= 80` English words / `<= 150` Chinese chars): jot quick observations with 1-click AI polish and paste training-curve screenshots straight from clipboard (`.assets/`); agents self-polish out filler before writing, and **any edit touching human-authored paragraphs requires your 1-click approval**.
 3. **Zero-Filing Capture vs. Nested Folder Overhead**: Never switch to a browser to pick a workspace or create nested folders first. Type natural language in the bottom composer (`TODO P0` plans, loss-spike notes, paper tricks, or architecture questions) — BothPage detects your active repository/project automatically while keeping clean editorial document cards on screen and Git-friendly `YAML + Markdown` on disk.
 4. **Clean Code Repositories**: Stops agents from littering scattered `.md` scratch files across your code repo; enforces 6 scan-reading rules and `covers:` code-freshness checks on `docs/`.
@@ -73,7 +73,7 @@ brew install --cask zhiyuanvision-lang/tap/bothpage
 
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.3.1.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`BothPage`** in Open VSX or install `bothpage-vscode-0.3.2.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ### 4. How to Write in the Input Box (Zero-Filing Capture)
 
