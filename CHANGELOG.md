@@ -1,9 +1,15 @@
 # Changelog
 
+## 0.3.3 (2026-12-10)
+
+- Rebranded to NoteButler (笔记管家 · "把笔记交给管家，要用时问管家") across Desktop (`NoteButler.app`), VS Code / Cursor / Antigravity, MCP, and listings while preserving existing `bothpage` CLI, `~/Bothpage` vault, and Pro entitlements.
+- Unified single-entry Todo Editor sheet integrating title, priority, project, schedule, due date, topic, AI-polished plan details, key points, image paste, Markdown source, and an append-only `## 进度` progress timeline with automatic completion detection (`done` / `Done` / `完成` / `100%` + optional LLM fallback).
+- Redesigned Agent Dispatch dialog with a compact task header, balanced 3-column agent selector, unified workspace & session continuity card, progressive-disclosure context prompt inspector, and `⌘↵` / `Esc` shortcuts.
+
 ## 0.3.2 (2026-12-09)
 
 - Diary, agent dispatch, an editable activity log and upcoming tasks, with one capture route for all of them.
-- Store listings now share one source (listing.json): the title "Markdown Notes & Agent Memory · BothPage", core capabilities, and the same search keywords on every host.
+- Store listings now share one source (listing.json): the title "Markdown Notes & Agent Memory · NoteButler", core capabilities, and the same search keywords on every host.
 
 ## 0.3.1 (2026-12-08)
 
@@ -29,7 +35,7 @@
 
 ## 0.2.2 (2026-12-04)
 
-- Marketplace ASO & positioning upgrade: unified high-BM25 display titles (`Markdown Notes & Agent Memory · BothPage` / `AI 研发与实验笔记 · BothPage`), sharpened search keywords, and added first-screen differentiation against cloud docs (Notion / Feishu / Google Docs) for developers & ML researchers co-maintaining notes with AI agents.
+- Marketplace ASO & positioning upgrade: unified high-BM25 display titles (`Markdown Notes & Agent Memory · NoteButler` / `AI 研发与实验笔记 · NoteButler`), sharpened search keywords, and added first-screen differentiation against cloud docs (Notion / Feishu / Google Docs) for developers & ML researchers co-maintaining notes with AI agents.
 - VS Code & Open VSX bilingual localization: added single-language `package.nls.json` (EN) and `package.nls.zh-cn.json` (zh-CN), `AI` primary category, 26 high-intent search tags, and full marketplace README packaging.
 
 ## 0.2.1 (2026-12-04)
@@ -42,10 +48,10 @@
 ## 0.2.0 (2026-12-04)
 
 - The desktop app now follows your editor: the VS Code / Cursor / Antigravity extension tells it which project you are working on (on startup, window focus and workspace change), and the app opens on that project instead of always `inbox`.
-- Jump both ways: the extension's new `BothPage: Open in Desktop App` command (also on the panel title) brings up the desktop app on the current project, and the desktop project page has `Open in Cursor / Antigravity / VS Code`, which opens the project's repository in the editor you came from.
+- Jump both ways: the extension's new `NoteButler: Open in Desktop App` command (also on the panel title) brings up the desktop app on the current project, and the desktop project page has `Open in Cursor / Antigravity / VS Code`, which opens the project's repository in the editor you came from.
 - When the desktop app and editor panels run at the same time, only one of them runs the automatic git sync per interval.
 - The shared runtime used by MCP and hooks (`~/.bothpage/runtime`) is upgraded automatically by a newer desktop app or extension, and editor configs use a node path that survives Homebrew upgrades; the Cursor stop hook is rewritten instead of left stale.
-- DeepSeek Harness: the BothPage panel opens again in Harness 0.2.2 (it had no entry in the New Tab menu, used a retired slot, and could not find its web UI).
+- DeepSeek Harness: the NoteButler panel opens again in Harness 0.2.2 (it had no entry in the New Tab menu, used a retired slot, and could not find its web UI).
 - CLI: `bothpage --version` prints the version, `bothpage <tool> --help` prints the tool's arguments, and other unknown options are refused instead of being written to the journal.
 
 ## 0.1.4 (2026-12-04)
@@ -57,6 +63,6 @@
 
 ## 0.1.3 (2026-12-03)
 
-- Initial public release of BothPage Desktop (macOS / Windows / Linux), CLI (`bothpage`), MCP Server (`bothpage-mcp`), VS Code / Open VSX extension, Google Antigravity plugin, and DeepSeek Harness plugin (`dsh-bothpage`).
+- Initial public release of NoteButler Desktop (macOS / Windows / Linux), CLI (`bothpage`), MCP Server (`bothpage-mcp`), VS Code / Open VSX extension, Google Antigravity plugin, and DeepSeek Harness plugin (`dsh-bothpage`).
 - Real-time bidirectional Markdown ⇄ Logical Structure / Mind Map sync + clipboard image paste (`.assets/`).
 - Offline BM25 + multilingual vector hybrid semantic search, 6-rule `docs/` structure checker, and 7-active-usage-day free trial.

@@ -1,13 +1,13 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "bothpage",
-  "displayName": "Markdown Notes & Agent Memory · BothPage",
-  "version": "0.3.2",
-  "description": "Local Markdown + Git notes co-maintained by devs, ML researchers & AI agents right in your IDE.",
+  "displayName": "AI Markdown Notes & Agent Memory · NoteButler",
+  "version": "0.3.3",
+  "description": "Your AI note butler: notes, journal, plans & projects, organized and recalled on request.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Use BothPage in the current workspace",
-    "Run BothPage on this project and open the interactive view"
+    "Use NoteButler in the current workspace",
+    "Run NoteButler on this project and open the interactive view"
   ],
   "author": {
     "name": "Zhiyuan Vision",
@@ -32,6 +32,9 @@
     "notion-alternative",
     "obsidian",
     "documentation",
+    "notebutler",
+    "note-taking",
+    "journal",
     "bothpage"
   ]
 }

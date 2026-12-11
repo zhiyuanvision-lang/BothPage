@@ -1,9 +1,9 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bothpage",
-  "displayName": "Markdown Notes & Agent Memory · BothPage",
-  "version": "0.3.2",
-  "description": "Local Markdown + Git notes co-maintained by devs, ML researchers & AI agents right in your IDE.",
+  "displayName": "AI Markdown Notes & Agent Memory · NoteButler",
+  "version": "0.3.3",
+  "description": "Your AI note butler: notes, journal, plans & projects, organized and recalled on request.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",
@@ -27,6 +27,9 @@
     "notion-alternative",
     "obsidian",
     "documentation",
+    "notebutler",
+    "note-taking",
+    "journal",
     "bothpage"
   ],
   "skills": "./packages/claude-plugin/skills",

@@ -1,8 +1,8 @@
 {
   "name": "bothpage",
-  "displayName": "Markdown Notes & Agent Memory · BothPage",
-  "version": "0.3.2",
-  "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights.",
+  "displayName": "AI Markdown Notes & Agent Memory · NoteButler",
+  "version": "0.3.3",
+  "description": "Your AI note butler: jot notes, journal, plans & project logs; it files and tidies them for you, and brings back what you need when you ask. Local Markdown + Git, shared with Claude Code, Cursor & other AI agents.",
   "author": {
     "name": "Zhiyuan Vision",
     "email": "contact@zhiyuanv.com",
@@ -30,6 +30,9 @@
     "notion-alternative",
     "obsidian",
     "documentation",
+    "notebutler",
+    "note-taking",
+    "journal",
     "bothpage"
   ],
   "skills": "./skills/"

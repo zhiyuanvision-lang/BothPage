@@ -1,6 +1,6 @@
-# BothPage MCP Server — One-Click Installation Guide (`llms-install.md`)
+# NoteButler MCP Server — One-Click Installation Guide (`llms-install.md`)
 
-BothPage (`bothpage-mcp`) is a local-first Node.js (>= 22) MCP server for Markdown + Git engineering and ML research notes co-maintained by humans and AI coding agents (`~/Bothpage`). **No API key, cloud account, cloning, or local build is required.**
+NoteButler (`bothpage-mcp`) is a local-first Node.js (>= 22) MCP server for Markdown + Git engineering and ML research notes co-maintained by humans and AI coding agents (`~/Bothpage`). **No API key, cloud account, cloning, or local build is required.**
 
 ## MCP Configuration (`cline_mcp_settings.json` / `mcp.json`)
 
