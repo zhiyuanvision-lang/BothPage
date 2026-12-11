@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4 (2026-12-11)
+
+- Store listings renamed to "AI Notes, Todos & Daily Journal · NoteButler" (中文：AI 笔记待办与日记周报 · NoteButler) with descriptions covering notes, todo progress, diary, work log and weekly reports.
+- New bilingual demo GIFs: quick note, todo into today's plan, todo progress, agent progress, diary, one-click weekly report and search.
+
 ## 0.3.3 (2026-12-10)
 
 - Rebranded to NoteButler (笔记管家 · "把笔记交给管家，要用时问管家") across Desktop (`NoteButler.app`), VS Code / Cursor / Antigravity, MCP, and listings while preserving existing `bothpage` CLI, `~/Bothpage` vault, and Pro entitlements.

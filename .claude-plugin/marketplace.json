@@ -5,15 +5,15 @@
     "email": "contact@zhiyuanv.com"
   },
   "metadata": {
-    "description": "Your AI note butler: jot notes, journal, plans & project logs; it files and tidies them for you, and brings back what you need when you ask. Local Markdown + Git, shared with Claude Code, Cursor & other AI agents.",
-    "version": "0.3.3"
+    "description": "AI notes, todos & daily journal: capture Markdown notes in 30 seconds, track todo progress, keep a diary or work log, make a weekly report, and ask to find any note. Works with Claude Code, Cursor, Codex & VS Code. Local Markdown + Git.",
+    "version": "0.3.4"
   },
   "plugins": [
     {
       "name": "bothpage",
       "source": "./packages/claude-plugin",
-      "description": "Your AI note butler: jot notes, journal, plans & project logs; it files and tidies them for you, and brings back what you need when you ask. Local Markdown + Git, shared with Claude Code, Cursor & other AI agents.",
-      "version": "0.3.3",
+      "description": "AI notes, todos & daily journal: capture Markdown notes in 30 seconds, track todo progress, keep a diary or work log, make a weekly report, and ask to find any note. Works with Claude Code, Cursor, Codex & VS Code. Local Markdown + Git.",
+      "version": "0.3.4",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com"
@@ -22,23 +22,22 @@
       "repository": "https://github.com/zhiyuanvision-lang/BothPage",
       "category": "productivity",
       "keywords": [
-        "markdown-notes",
-        "agent-memory",
         "ai-notes",
-        "developer-notes",
-        "research-notes",
-        "experiment-log",
+        "todo",
+        "daily-journal",
+        "diary",
+        "weekly-report",
+        "work-log",
+        "markdown-notes",
+        "note-taking",
+        "project-notes",
+        "agent-memory",
         "knowledge-base",
         "mcp-server",
         "claude-code",
         "cursor",
         "codex",
-        "notion-alternative",
-        "obsidian",
-        "documentation",
         "notebutler",
-        "note-taking",
-        "journal",
         "bothpage"
       ]
     }

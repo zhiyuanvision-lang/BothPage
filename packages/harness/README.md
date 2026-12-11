@@ -73,7 +73,7 @@ brew install --cask zhiyuanvision-lang/tap/bothpage
 
 ### 3. VS Code / Cursor / Windsurf Extension
 
-Search **`NoteButler`** in Open VSX or install `bothpage-vscode-0.3.3.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
+Search **`NoteButler`** in Open VSX or install `bothpage-vscode-0.3.4.vsix` from [Releases](https://github.com/zhiyuanvision-lang/BothPage/releases/latest).
 
 ### 4. How to Write in the Input Box (Zero-Filing Capture)
 
